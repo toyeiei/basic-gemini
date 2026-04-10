@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing Strategy | StrategyPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <header>
+        <nav>
+            <span class="logo">StrategyPro</span>
+            <a href="#contact" class="nav-cta">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-content">
+            <p class="eyebrow">Digital Marketing &amp; SEO</p>
+            <h1>Grow Your Business<br>with <span class="accent">Smarter Strategy.</span></h1>
+            <p class="hero-sub">Data-driven marketing strategies for ambitious solopreneurs ready to dominate their niche.</p>
+            <a href="#contact" class="btn-primary">Get a Free Strategy Call</a>
+        </div>
+        <div class="hero-scroll-hint">&#8595;</div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="container">
+            <p class="section-label">What I Do</p>
+            <h2>Services Built to <span class="accent">Rank &amp; Convert</span></h2>
+            <p class="section-sub">Everything you need to build visibility, authority, and a pipeline that works while you sleep.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">&#128269;</div>
+                    <h3>SEO Audits &amp; Strategy</h3>
+                    <p>Comprehensive technical and on-page audits with a clear roadmap to climb the rankings and stay there.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128196;</div>
+                    <h3>Content &amp; Keyword Strategy</h3>
+                    <p>Topic clusters, keyword mapping, and content briefs that target buyer-intent searches and drive qualified traffic.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128279;</div>
+                    <h3>Link Building &amp; Authority</h3>
+                    <p>White-hat link acquisition campaigns that build domain authority and long-term organic growth.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128200;</div>
+                    <h3>Digital Growth Strategy</h3>
+                    <p>Full-funnel strategy combining SEO, paid media, email, and analytics to scale your solopreneur business.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128101;</div>
+                    <h3>Local SEO</h3>
+                    <p>Google Business Profile optimisation, local citations, and geo-targeted content to win customers near you.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">&#128202;</div>
+                    <h3>Analytics &amp; Reporting</h3>
+                    <p>Custom GA4 dashboards and monthly reports that translate data into clear, actionable decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEAD ACQUISITION -->
+    <section id="contact">
+        <div class="container">
+            <p class="section-label">Let's Work Together</p>
+            <h2>Ready to <span class="accent">Level Up?</span></h2>
+            <p class="section-sub">Drop your email below and I'll reach out within 24 hours to schedule your free strategy session.</p>
+            <form id="lead-form" novalidate>
+                <div class="form-row">
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                    <input type="email" id="email" name="email" placeholder="Your email address" required>
+                </div>
+                <input type="text" id="website" name="website" placeholder="Your website URL (optional)">
+                <select id="service" name="service">
+                    <option value="" disabled selected>What do you need help with?</option>
+                    <option value="seo-audit">SEO Audit &amp; Strategy</option>
+                    <option value="content">Content &amp; Keyword Strategy</option>
+                    <option value="link-building">Link Building</option>
+                    <option value="growth">Digital Growth Strategy</option>
+                    <option value="local-seo">Local SEO</option>
+                    <option value="analytics">Analytics &amp; Reporting</option>
+                    <option value="other">Something else</option>
+                </select>
+                <button type="submit" class="btn-primary btn-full">Send My Request &rarr;</button>
+                <p id="form-message" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 StrategyPro. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

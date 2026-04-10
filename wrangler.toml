@@ -1,0 +1,8 @@
+name = "teaching-ai-pro"
+main = "worker.js"
+compatibility_date = "2026-04-10"
+workers_dev = true
+preview_urls = true
+
+[assets]
+directory = "./web"

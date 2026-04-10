@@ -1,0 +1,18 @@
+{
+  "name": "teaching-ai-pro",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker deployment for the Teaching-AI-Pro marketing site",
+  "main": "server.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.81.1"
+  }
+}
