@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "age": 28,
+    "company": "TechCorp",
+    "email": "alice@techcorp.com"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "age": 35,
+    "company": "Innovate Ltd",
+    "email": "bob@innovate.com"
+  },
+  {
+    "id": 3,
+    "name": "Charlie Davis",
+    "age": 42,
+    "company": "Solutions Inc",
+    "email": "charlie@solutions.com"
+  }
+]
